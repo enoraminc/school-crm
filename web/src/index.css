@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-board: #1f3d34;
+  --color-board-dark: #162d26;
+  --color-chalk: #f0cf5b;
+  --color-page: #f4f6f3;
+  --color-line: #d9dfd9;
+  --color-ink: #1b2622;
+  --color-soft: #55645d;
+}
+
+@layer base {
+  body {
+    @apply bg-page text-ink antialiased;
+  }
+  button:not(:disabled),
+  select {
+    @apply cursor-pointer;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-amber-600;
+  }
+}
